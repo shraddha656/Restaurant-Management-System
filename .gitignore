@@ -1,0 +1,28 @@
+############################
+# Angular
+############################
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.angular/
+Frontend/.vscode/
+
+############################
+# Spring Boot / Java
+############################
+Backend/target/
+Backend/*.log
+Backend/.classpath
+Backend/.project
+Backend/.settings/
+
+############################
+# IDE files
+############################
+.idea/
+*.iml
+
+############################
+# OS files
+############################
+.DS_Store
+Thumbs.db
